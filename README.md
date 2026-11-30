@@ -1,6 +1,7 @@
 # FinalProject-10-26
 0010 Final Project
 <<<<<<< HEAD
+**EVERYONE HAS TO ANSWER:** Conclusion: Reflect on how the data-driven determination of “best neighborhood” is the same or different from your personal favorite neighborhood. Each member of the group should write their own response to this. If you email your response I can create a final notebook including this and our visuals. 
 
 GitHub Repo Requirements (*Can be deleted/reformatted later*)
 - The final report Jupyter notebook
