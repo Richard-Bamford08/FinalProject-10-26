@@ -1,12 +1,11 @@
 # FinalProject-10-26
 0010 Final Project
-GitHub Repo Requirements (*Can be deleted/reformatted later*)
+GitHub Repo Requirements 
 - **The final report Jupyter notebook** - We have to have a notebook that contains all of our conclusions
-- Each group member's personal notebook(s) (Show your work)
-- A Readme that contains:
-- Team name
-- Metric: Neighborhood Safety 
-- Team members and their email addresses
+- Canvas Group: #2
+- Metric: Neighborhood Safety
+  
+- Team Members and Contact Info
 1. Richard Bamford, rab563@pitt.edu (Working with Incidents Dataset)
 2. Erin Morrison, esm162@pitt.edu (working with arrest dataset)
 3. Zachary Bateman, zmb50@pitt.edu (Working with the Fire Incidents Dataset.)\
